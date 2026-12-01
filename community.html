@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore community culture, events, and ways to get involved.">
+    <title>Community Culture | The Culture</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="community-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Website Header -->
+    <header class="site-header">
+        <div class="container">
+            <h1>The Culture</h1>
+            <p class="site-tagline">
+                Exploring culture, history, and community.
+            </p>
+
+            <!-- Main Navigation -->
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shoes.html">Shoes</a></li>
+                    <li><a href="music.html">Music</a></li>
+                    <li><a href="food.html">Food</a></li>
+                    <li><a href="sports.html">Sports</a></li>
+                    <li>
+                        <a href="community.html" aria-current="page">
+                            Community
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" class="container">
+
+        <!-- Community Introduction -->
+        <section class="content-section" aria-labelledby="community-heading">
+            <h2 id="community-heading">Community Culture</h2>
+
+            <p>
+                Community culture brings people together through
+                traditions, celebrations, and shared experiences.
+                Local events help people connect, learn about
+                different backgrounds, and celebrate diversity.
+            </p>
+        </section>
+
+        <!-- Community Events -->
+        <section class="content-section" aria-labelledby="events-heading">
+            <h2 id="events-heading">Community Events</h2>
+
+            <p>
+                Explore examples of activities that bring
+                communities together.
+            </p>
+
+            <!-- Event Category Filter -->
+            <div class="filter-container">
+                <label for="event-category">
+                    Filter Events by Category:
+                </label>
+
+                <select id="event-category" name="event-category">
+                    <option value="all">All Events</option>
+                    <option value="music">Music</option>
+                    <option value="food">Food</option>
+                    <option value="art">Art</option>
+                </select>
+
+                <p id="filter-message" class="filter-note" role="status">
+                    Showing all 3 events.
+                </p>
+            </div>
+
+            <!-- Event Cards -->
+            <div class="event-grid">
+
+                <article class="event-card" data-category="music">
+                    <h3>Community Music Festival</h3>
+                    <p><strong>Category: Music</strong></p>
+                    <p>
+                        A sample community event where local
+                        performers share music and cultural
+                        traditions.
+                    </p>
+                </article>
+
+                <article class="event-card" data-category="food">
+                    <h3>International Food Celebration</h3>
+                    <p><strong>Category: Food</strong></p>
+                    <p>
+                        A sample gathering where community
+                        members explore foods from different
+                        cultures.
+                    </p>
+                </article>
+
+                <article class="event-card" data-category="art">
+                    <h3>Local Art Showcase</h3>
+                    <p><strong>Category: Art</strong></p>
+                    <p>
+                        A sample event highlighting artwork,
+                        creativity, and cultural expression.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Get Involved -->
+        <section class="content-section" aria-labelledby="involved-heading">
+            <h2 id="involved-heading">Get Involved</h2>
+
+            <p>
+                Community participation helps people build
+                relationships and support local traditions.
+                Attending events, volunteering, and sharing
+                ideas are ways to become involved.
+            </p>
+        </section>
+
+        <!-- Frequently Asked Questions -->
+        <section class="content-section" aria-labelledby="faq-heading">
+            <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+            <p>
+                Learn more about community events and ways to get involved.
+            </p>
+
+            <div class="faq-item">
+                <h3>
+                    <button class="faq-question" type="button"
+                        aria-expanded="false" aria-controls="faq-answer-1">
+                        How can I get involved in my community?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                </h3>
+
+                <div class="faq-answer" id="faq-answer-1" hidden>
+                    <p>
+                        You can attend local events, volunteer,
+                        support local businesses, and participate
+                        in community activities.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <h3>
+                    <button class="faq-question" type="button"
+                        aria-expanded="false" aria-controls="faq-answer-2">
+                        What types of community events are available?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                </h3>
+
+                <div class="faq-answer" id="faq-answer-2" hidden>
+                    <p>
+                        Community events can include music festivals,
+                        food celebrations, art showcases, and other
+                        cultural activities.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <h3>
+                    <button class="faq-question" type="button"
+                        aria-expanded="false" aria-controls="faq-answer-3">
+                        Why is community participation important?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                </h3>
+
+                <div class="faq-answer" id="faq-answer-3" hidden>
+                    <p>
+                        Community participation helps people connect,
+                        learn about different cultures, and build
+                        stronger relationships.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>The Culture | IT 240 Group Website Project</p>
+        <p>Community page created by Jahlyn Jones.</p>
+    </footer>
+
+    <script src="community.js" defer></script>
+</body>
+</html>
